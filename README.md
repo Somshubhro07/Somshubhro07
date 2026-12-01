@@ -25,7 +25,7 @@ I'm a backend and full-stack developer based in Kolkata. I work mostly in Python
 
 - **Software Developer Intern** at Nyomik Creative Labs (since Sept 2026)
 - **Backend Developer (part-time)** at Aaditri Global Tech: Python backends, PostgreSQL, AWS, DPDP Act compliance
-- **Co-Founder** of Daze & Co, a small agency building web apps and backend systems for clients in India and abroad
+- **Co-Founder** of [Daze & Co](https://www.dazeco.in), a small agency building web apps and backend systems for clients in India and abroad
 - **Verified AI Expert** at Outlier.ai
 - **BCA student** at The Heritage Academy, Kolkata (expected 2027)
 
@@ -105,6 +105,9 @@ Pulls sales data, runs a predictive model, and shows trends and forecasts to non
 <p align="left">
   <a href="https://www.linkedin.com/in/somshubhro-guha-46b892272/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/Somshubhro_7/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://codepen.io/Somshubhro" target="_blank">
     <img src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white" />
