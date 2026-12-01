@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Somshubhro Guha 👋</h1>
 
-<h3 align="center">Backend Engineer · Systems Programmer · Python</h3>
+<h3 align="center">Backend and Full-Stack Developer · Python · Linux Internals</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Building+with+Python%2C+TypeScript+%26+Linux+internals;Wrote+a+container+runtime+using+raw+kernel+syscalls;PostgreSQL+%7C+FastAPI+%7C+AWS+%7C+Docker" alt="Typing SVG" />
@@ -8,19 +8,30 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
-I build backend systems and dig into the layers most people don't — syscalls, namespaces, container internals. Most recently that meant writing **[PyCrate](https://github.com/Somshubhro07)**, a container runtime from scratch in Python, talking to the Linux kernel directly through `ctypes`.
+I'm a backend and full-stack developer based in Kolkata. I work mostly in Python, PostgreSQL and AWS, and I like understanding what happens below the framework layer: syscalls, namespaces, container internals. My main project is **[PyCrate](https://github.com/Somshubhro07)**, a container runtime I wrote from scratch in Python that talks to the Linux kernel directly through `ctypes`.
 
-- 🐍 Python-first, but comfortable across the JS/TS ecosystem when the project calls for it
-- 🐧 Into Linux internals — namespaces, cgroups, OverlayFS, the stuff Docker is built on
-- 🧠 Spend a good chunk of time evaluating AI-generated code for correctness and reasoning quality
-- 💬 Ask me about backend architecture, Linux internals, or container runtimes
-- ⚡ Fun fact: I'm left-handed
+- Python first, but comfortable across the JS/TS ecosystem when a project needs it
+- Into Linux internals: namespaces, cgroups, OverlayFS, the pieces Docker is built on
+- Work on DPDP Act (India) compliance and data handling from the code side
+- Evaluate AI-generated code for correctness and reasoning quality
+- Ask me about backend architecture, Linux internals, or container runtimes
+- Fun fact: I'm left-handed
 
 ---
 
-### 🛠️ Tech Stack
+### What I'm Doing Now
+
+- **Software Developer Intern** at Nyomik Creative Labs (since Sept 2026)
+- **Backend Developer (part-time)** at Aaditri Global Tech: Python backends, PostgreSQL, AWS, DPDP Act compliance
+- **Co-Founder** of Daze & Co, a small agency building web apps and backend systems for clients in India and abroad
+- **Verified AI Expert** at Outlier.ai
+- **BCA student** at The Heritage Academy, Kolkata (expected 2027)
+
+---
+
+### Tech Stack
 
 **Languages**
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -45,11 +56,12 @@ I build backend systems and dig into the layers most people don't — syscalls, 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Cloud, DevOps & Systems**
+**Cloud, DevOps & Tools**
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 **AI & Data**
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -58,39 +70,29 @@ I build backend systems and dig into the layers most people don't — syscalls, 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
 
-**Design & Tools**
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
 ---
 
-### 🌟 Featured Projects
+### Featured Projects
 
-**🐳 PyCrate** — *Python · ctypes · cgroups v2 · OverlayFS · FastAPI*
-A container runtime built from scratch, talking to the Linux kernel directly — namespaces, cgroups, OverlayFS, and a seccomp filter, no Docker underneath.
+**PyCrate** | *Python · ctypes · cgroups v2 · OverlayFS · FastAPI · Next.js*
+A container runtime built from scratch that talks to the Linux kernel directly, with no Docker underneath. It sets up PID, NET, MNT, UTS and IPC namespaces, cgroups v2 CPU and memory limits, OverlayFS layers, capability dropping and a seccomp filter that blocks 22 syscalls. It also ships with a CLI, compose orchestration, a multi-node scheduler and a Next.js dashboard.
 
-**📈 Predictive Sales Dashboard** — *Python · Pandas · Scikit-learn*
-Forecasts sales trends from raw data for non-technical business owners, ~80% accuracy on test data.
-
-**📊 Stock Market Analysis Tool** — *Python · BigQuery*
-Pulls historical stock data and visualizes price trends, volatility, and entry signals.
-
-**📦 Shop-Sync** — *Node.js · Express · MongoDB · PostgreSQL*
+**Shop-Sync** | *Node.js · Express · MongoDB · PostgreSQL*
 Inventory management with role-based access, tracking 500+ SKUs with indexed queries.
 
-**🍵 Tea E-Commerce Platform** — *MERN · Tailwind CSS*
-Full storefront — catalog, cart, checkout — sub-2s load times.
+**Predictive Sales Dashboard** | *Python · Pandas · Scikit-learn · MERN*
+Pulls sales data, runs a predictive model, and shows trends and forecasts to non-technical business owners.
 
-**🏠 Airbnb Clone** — *MERN Stack*
-Listings, search/filter, and a basic recommendation engine based on user behavior.
+**Other projects**
 
-**🚕 Uber Clone** — *MERN · WebSockets*
-Real-time ride tracking with sub-500ms latency and live driver matching.
+- **Stock Market Analysis Tool** (Python, BigQuery): pulls historical stock data and visualizes price trends, volatility and entry signals.
+- **Tea E-Commerce Platform** (MERN, Tailwind CSS): storefront with catalog, cart and checkout, loading in under 2 seconds.
+- **Airbnb Clone** (MERN): listings, search and filtering, and a basic recommendation engine based on user behavior.
+- **Uber Clone** (MERN, WebSockets): real-time ride tracking with under 500ms latency in testing, plus driver matching.
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Somshubhro07&theme=dark&hide_border=false" />
@@ -98,14 +100,11 @@ Real-time ride tracking with sub-500ms latency and live driver matching.
 
 ---
 
-### 🌐 Connect With Me
+### Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/somshubhro-guha-46b892272/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://quora.com/profile/Somshubhro" target="_blank">
-    <img src="https://img.shields.io/badge/Quora-%23B92B27.svg?style=for-the-badge&logo=Quora&logoColor=white" />
   </a>
   <a href="https://codepen.io/Somshubhro" target="_blank">
     <img src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white" />
@@ -114,9 +113,3 @@ Real-time ride tracking with sub-500ms latency and live driver matching.
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Somshubhro07&icon=0&color=0" />
-</p>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
